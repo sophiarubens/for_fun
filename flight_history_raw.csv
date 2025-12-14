@@ -1,0 +1,135 @@
+origin,destination,airline,month,year,distance (km)
+BOS,JFK,American,July,2003,300
+JFK,EZE,American,July,2003,8500
+EZE,JFK,American,July,2003,8500
+JFK,BOS,American,July,2003,300
+BOS,JFK,American,November,2006,300
+JFK,EZE,American,November,2006,8500
+EZE,JFK,American,November,2006,8500
+JFK,BOS,American,November,2006,300
+BOS,DFW,American,December,2008,2513
+DFW,EZE,American,December,2008,8507
+EZE,DFW,American,January,2009,8507
+DFW,BOS,American,January,2009,2513
+BOS,JFK,American,December,2009,300
+JFK,EZE,American,December,2009,8500
+EZE,JFK,American,January,2010,8500
+JFK,BOS,American,January,2010,300
+JFK,SCL,LAN,December,2010,8203
+SCL,EZE,LAN,December,2010,1141
+EZE,SCL,LAN,January,2011,1141
+SCL,JFK,LAN,January,2011,8203
+BOS,MIA,American,December,2011,2025
+MIA,EZE,American,December,2011,7091
+EZE,MIA,American,January,2012,7091
+MIA,BOS,American,January,2012,2025
+BOS,JFK,American,December,2012,300
+JFK,EZE,American,December,2012,8500
+EZE,JFK,American,January,2013,8500
+JFK,BOS,American,January,2013,300
+BOS,MIA,American,October,2014,2025
+MIA,EZE,American,October,2014,7091
+EZE,MIA,American,October,2014,7091
+MIA,BOS,American,October,2014,2025
+BOS,JFK,American,July,2015,300
+JFK,EZE,American,July,2015,8500
+EZE,JFK,American,August,2015,8500
+JFK,BOS,American,August,2015,300
+BOS,JFK,American,July,2016,300
+JFK,EZE,American,July,2016,8500
+EZE,JFK,American,August,2016,8500
+JFK,BOS,American,August,2016,300
+BOS,CLT,Delta,March,2005,1172
+CLT,HHH,Delta,April,2005,332
+HHH,CLT,Delta,May,2005,332
+CLT,BOS,Delta,June,2005,1172
+BOS,LHR,British,August,2006,5254
+LHR,BOS,British,August,2006,5254
+BOS,ATL,Continental,July,2009,1522
+ATL,SJO,Continental,July,2009,2618
+SJO,ATL,Continental,July,2009,2618
+ATL,BOS,Continental,July,2009,1522
+BOS,ATL,Delta,July,2010,1522
+ATL,SJO,Delta,July,2010,2618
+SJO,ATL,Delta,July,2010,2618
+ATL,BOS,Delta,July,2010,1522
+MHT,MIA,Delta,July,2011,2065
+MIA,LIR,Delta,July,2011,1771
+LIR,MIA,Delta,July,2011,1771
+MIA,MHT,Delta,July,2011,2065
+BOS,PHL,Southwest,October,2011,450
+PHL,BOS,Southwest,October,2011,450
+BOS,DUB,Aer Lingus,July,2012,4816
+DUB,LIN,Aer Lingus,July,2012,1430
+LIN,DUB,Aer Lingus,July,2012,1430
+DUB,BOS,Aer Lingus,July,2012,4816
+BOS,SFO,American,June,2013,4352
+LAX,BOS,American,July,2013,4202
+BOS,KEF,Icelandair,June,2014,3883
+KEF,BOS,Icelandair,June,2014,3883
+BOS,KEF,Icelandair,June,2015,3883
+KEF,HEL,Icelandair,June,2015,2453
+CPH,KEF,Icelandair,July,2015,2151
+KEF,BOS,Icelandair,July,2015,3883
+BOS,TER,Air Açores,July,2016,3699
+TER,PIX,Air Açores,July,2016,120
+PIX,PDL,Air Açores,July,2016,257
+PDL,BOS,Air Açores,July,2016,3854
+BOS,KEF,Icelandair,February,2017,3883
+KEF,BOS,Icelandair,March,2017,3883
+BOS,JFK,American,July,2017,300
+JFK,CMN,Royal Air Maroc,July,2017,5809
+CMN,JFK,Royal Air Maroc,July,2017,5809
+JFK,BOS,American,July,2017,300
+BOS,FLL,jetBlue,February,2018,1991
+FLL,BOS,jetBlue,February,2018,1991
+BOS,FLL,American,July,2018,1991
+FLL,CTG,American,July,2018,1798
+BAQ,MIA,American,July,2018,1749
+MIA,BOS,American,July,2018,2025
+PSM,ACK,Linear Air Taxi,August,2018,212
+ACK,BOS,Cape Air,August,2018,146
+BOS,MCO,jetBlue,February,2019,1804
+MCO,BOS,jetBlue,February,2019,1804
+BOS,SEA,Alaska,June,2019,4017
+SEA,FAI,Alaska,June,2019,2467
+FAI,CXF,Air Arctic,June,2019,292
+CXF,FAI,Air Arctic,June,2019,292
+ANC,JNU,Alaska,June,2019,919
+JNU,GST,Alaska Seaplanes,June,2019,66
+GST,JNU,Alaska,June,2019,66
+JNU,SEA,Alaska,July,2019,1463
+SEA,BOS,Alaska,July,2019,4017
+BOS,BCN,LEVEL,August,2019,5873
+BCN,BOS,LEVEL,August,2019,5873
+BOS,LGA,jetBlue,December,2019,297
+LGA,BOS,jetBlue,December,2019,297
+BOS,KEF,Icelandair,December,2021,3883
+KEF,BOS,Icelandair,December,2021,3883
+BOS,BCN,LEVEL,September,2022,5873
+BCN,BOS,LEVEL,September,2022,5873
+BOS,BCN,LEVEL,December,2022,5873
+BCN,MLA,Vueling,December,2022,1236
+PMO,FCO,Ryanair,December,2022,409
+FCO,BOS,ITA,January,2023,6587
+BOS,MAD,Iberia,August,2023,5487
+MAD,LCG,Iberia,August,2023,506
+BCN,BOS,LEVEL,August,2023,5873
+BOS,DUB,Aer Lingus,December,2023,4816
+DUB,BOS,Aer Lingus,January,2024,4816
+BOS,LIS,TAP,June,2024,5137
+VGO,BIO,Vueling,June,2024,483
+EAS,BCN,Iberia,July,2024,392
+BCN,BOS,LEVEL,July,2024,5873
+YUL,BOS,Air Canada,December,2024,409
+BOS,YUL,Air Canada,January,2025,409
+YUL,DTW,Air Canada,June,2025,853
+DTW,YUL,Air Canada,June,2025,853
+YUL,BCN,Air Canada,December,2025,5927
+BCN,CPH,Norwegian,December,2025,1770
+CPH,CDG,AirFrance,January,2026,1006
+ORY,YUL,Frenchbee,January,2026,5543
+YUL,GVA,Air Canada,March,2026,5922
+GVA,YUL,Air Canada,March,2026,5922
+YUL,LYS,Air Canada,June,2026,5882
+LYS,YUL,Air Canada,June,2026,5882
